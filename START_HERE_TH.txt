@@ -1,0 +1,73 @@
+STARDEW LOCAL AGENT 2.7.0 BETA — EASY SETUP
+30 ธันวาคม 2569
+
+ผู้เล่น Windows / Player release
+1. หยุด AI เดิมด้วย F9 ปิดเกม SMAPI และ Launcher เดิม
+2. แตก ZIP ให้ครบลงโฟลเดอร์ใหม่ (อย่ารันจากในหน้าต่าง ZIP)
+3. ดับเบิลคลิก RUN_AGENT.bat เพียงไฟล์เดียว
+4. หากยังไม่มี Python ระบบจะถามก่อนติดตั้ง Python 3.12 ผ่าน winget
+5. ตอบ y เพื่อจัดเก็บโปรแกรมในโฟลเดอร์ผู้ใช้
+   %LOCALAPPDATA%\StardewLocalAgent\App
+   ไม่ต้องใช้ Git ไม่ต้องคัดลอก Mod เอง ไม่ต้องใช้ PowerShell ด้วยตัวเอง
+   เลือกเก็บการตั้งค่าโมเดลเดิมจาก C:\StardewLocalAgent หากมี
+   เลือกสร้าง Shortcut บน Desktop ได้
+6. ทำ First-time setup ตามขั้นตอนในหน้าต่าง CMD
+   - ค้นหา Steam library ให้อัตโนมัติ ถ้ามีหลายชุดให้เลือก
+   - หากหาเกมไม่พบ ให้เปิด Steam > Manage > Browse local files
+     คัดลอกที่อยู่โฟลเดอร์เกมมาวาง
+   - ตรวจ SMAPI และ Bridge 2.6.0 ถ้ามีตรงรุ่นแล้วจะข้ามการ Build
+   - ถ้าต้องติดตั้ง SMAPI, .NET SDK หรือ Ollama จะถามก่อนเสมอ
+   - เลือกโมเดล และอนุญาตดาวน์โหลดเฉพาะโมเดลที่ขาด (อาจใช้หลาย GB)
+   - ตรวจ Hash ของไฟล์ ฐานข้อมูล และการ import โมดูล
+   หากเครื่องต้องรีเฟรช PATH ให้ปิดแล้วเปิดใหม่ เลือก 12 เพื่อทำต่อ
+7. Setup complete: เลือก 2 Open Game, โหลดเซฟ Single-player,
+   แล้วเลือก 3 Start AI ใน CMD แยกกัน กลับไปโฟกัสหน้าต่างเกม
+   F9 หยุดฉุกเฉิน ไม่ต้องขออนุมัติการกระทำภายในเกม
+8. ครั้งถัดไปใช้ Shortcut หรือ
+   %LOCALAPPDATA%\StardewLocalAgent\App\RUN_AGENT.bat
+
+เมนู
+1 Build Mod / Rebuild Bridge
+2 Open Game (SMAPI only)
+3 Start AI (separate console)
+4 Reset AI memory (backup first)
+5 Inspect AI memory
+6 Choose AI models / download missing
+7 Check dependencies / updates
+8 Open Research Logs (Documents)
+9 Application health check (ชุด Developer ใช้ offline tests เต็ม)
+10 Knowledge Center
+11 Analyze latest event log
+12 First-time setup / repair
+13 Change game folder
+0 Exit launcher
+
+การเลือกโมเดล
+Compact: Qwen2.5 3B โมเดลเดียว (เครื่อง VRAM ต่ำ ความสามารถลดลง)
+Balanced: Qwen2.5 7B + 3B (แนะนำสำหรับเครื่อง VRAM 10GB)
+Strong: Qwen3 8B + Qwen2.5 3B
+ขนาดและความเร็วจริงขึ้นอยู่กับ quantization, context, VRAM/RAM
+Ollama รันในเครื่อง ไม่ต้องเช่า server; ต้องใช้อินเทอร์เน็ตตอนติดตั้ง
+ดาวน์โหลดโมเดลที่ยังไม่มี หรือเรียนรู้เว็บไซต์แบบเลือกใช้งาน
+ไม่มีการอัปโหลดเซฟหรือ Log ไปยังผู้พัฒนาโดยอัตโนมัติ
+
+การอัปเดต
+- แตก ZIP รุ่นใหม่ไปที่ใหม่ แล้ว RUN_AGENT.bat
+  โปรแกรมจะติดตั้งรุ่นใหม่แยกโฟลเดอร์และเปลี่ยน Launcher หลัก
+- รุ่นเก่าเก็บไว้เพื่อย้อนกลับได้ ไม่แตกทับ C:\StardewLocalAgent
+  และไม่ล้างไฟล์ของผู้ใช้
+- ไม่ควรเปิด AI จากสองโฟลเดอร์พร้อมกัน
+- เซฟ, Knowledge, ExperimentMemory และ ResearchLogs อยู่ที่เดิม
+- ข้อมูลตั้งค่าใหม่อยู่ใน %LOCALAPPDATA%\StardewLocalAgent\Settings
+- สำรองเซฟก่อนใช้ Beta โดยเฉพาะเซฟที่สำคัญ
+- ถ้าไม่ต้องการใช้แล้ว หยุด AI และปิดเกมก่อน สามารถลบเฉพาะ App
+  ของโปรแกรมได้หลังตรวจสอบว่ามีสำเนาที่ต้องการ ไม่ลบโฟลเดอร์
+  StardewLocalAgent ทั้งก้อนซึ่งเก็บความจำ และ Mod ในเกมยังต้อง
+  ถอนออกแยกต่างหากด้วยการตรวจชื่อ UniqueID
+
+ข้อจำกัด
+เวอร์ชันผู้เล่นยังเป็น Source installer ต้อง Build Bridge ครั้งแรกจาก
+เกมที่ผู้ใช้ติดตั้งเอง (ไม่มี DLL สำเร็จรูปจากเรา) และต้องทดสอบบน Windows
+จริง การตรวจข้อผิดพลาดแบบ offline ไม่รับประกันว่า AI จะไม่ติดในเกม
+ใช้ Single-player เท่านั้น ใช้ Bridge version 2.6.0 และ SMAPI >=4.5.2
+เป้าหมายเกม Stardew Valley 1.6.15 ไม่ได้รับรองเกม/Mod ทุกเวอร์ชัน

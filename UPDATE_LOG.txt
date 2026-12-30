@@ -1,0 +1,501 @@
+STARDEW LOCAL AGENT — V2.7.0 BETA | EASY SETUP
+2026-12-30
+
+- Player release is a clean, manifest-checked source package. No Git or
+  private research fixtures are required for installation.
+- One RUN_AGENT.bat: locate/install supported Python with consent, stage
+  a versioned application under local user data, preserve old versions
+  and settings, optional desktop shortcut.
+- Detect Steam libraries through registry and libraryfolders.vdf; verify
+  game folder and persist it outside code. Manual path supported.
+- Resumable setup checks SMAPI, matching bridge, .NET SDK only if a build
+  is needed, Ollama, and explicitly selected missing model downloads.
+- Compact single-model preset; current Balanced and Strong retained.
+- Menu 9 runs health check in player package, full tests in developer package.
+- Developer history, replay fixtures and full test suite retained separately.
+- Bridge remains 2.6.0. Windows setup/build needs actual Windows verification.
+
+STARDEW LOCAL AGENT — V2.6.3 BETA | NIGHT RECOVERY & DAILY TABLES
+2026-12-30
+
+- Keep ordinary uncertain-portal quarantine. For a committed return home
+  with no ordinary route, consider only live, same-day uncertain exits.
+- Recheck two distinct, recent, settled snapshots before approach and
+  again before crossing. No input during busy/changed state; no blind warp.
+- Cooldown 8 wall seconds, maximum two extra attempts per portal per day,
+  persisted before sending an authorized retry. F9 remains authoritative.
+- Learn confirmed same-day per-leg duration; reserve conservative P80
+  and geometric ETA, plus margin for multiple exits and recovery.
+- Same daily TXT now contains readable activity, outcome, work, coin,
+  wait-reason, bedtime/save tables alongside original replay records.
+- Menu 11 prints a read-only latest-day report. Distinguish actual save
+  from sleep intent, net overnight money from daytime coin movement.
+- Extract modern bedtime policy from options; keep legacy compatibility.
+- 680 offline tests passed (12 new). Native game interaction simulated;
+  live Windows/SMAPI test still required. Bridge stays at 2.6.0.
+
+STARDEW LOCAL AGENT — V2.6.2 BETA | ADAPTIVE NAVIGATION & RECOVERY
+2026-12-30
+
+- Real Day 4: successful Beach->Town portal (38,-1), uncertain portal
+  (40,-1); old whole-edge block lasted until game minute 1560.
+- Record portal evidence per save, map, type, tile and destination.
+  Quarantine only uncertain exact portals for that game day.
+  Prefer prior confirmed portals when live; retain guarded alternate routes.
+- Migrate matching same-save, same-day V2.6.1 edge blocks from paired native
+  request and log evidence; leave unmatched blocks alone.
+- Multi-map home ETA reserve; short cooldown for distinct live alternatives.
+- Bounded local mail, starter parcel, board and forage detours; persistent
+  original mission and normal revalidation retained. No blind HUD clicks.
+- NPC native-talk chase uses short-horizon staging, current live NPC identity
+  and position for interaction; non-closing distance counts as pursuit stall.
+- Idle recovery selects only admitted live alternatives, reports no-candidate
+  outcome when none is safe. Proactive verified bag capacity at one empty slot.
+- Advisory per-plant seasonal revenue estimate, using known crop facts.
+- 22 original anonymized replay frames plus exact portal event evidence.
+- Bridge unchanged at 2.6.0. Fully local. F9, sleep/save, focus and input guards
+  unchanged. See MAINTENANCE_262.txt for test scope and limitations.
+
+STARDEW LOCAL AGENT — V2.6.1 BETA | STRUCTURED KNOWLEDGE & MODULE CLEANUP
+2026-12-30
+
+- Functional module names: toolbar_policy, crafting_policy, game_queries,
+  mission_engine. All internal references updated; persisted memory keys retained.
+- 482 source-linked reference rows, previously 199: 134 recipes, 58 fish,
+  34 individual NPC gift tables, 23 quests, 95 mineral/forage objects.
+  Sources: Crafting, Fish, List of All Gifts, Quests, Minerals, Foraging pages
+  on Stardew Valley Wiki. All are factual records, not copied descriptions.
+- Recipe suggestions are bounded to live candidate recipes; current season,
+  map, time and known weather constrain ordinary-fish suggestions.
+- Installed-game catalog index resolves internal IDs and names, joins seed,
+  crop, fish price and recipe ingredient data; rejects empty replacement,
+  atomically rebuilds, reports missing tables and exporter errors.
+- Reference SQLite is built transactionally from validated unique JSON
+  records and records the SHA-256 of its source.
+- Bridge protocol/assembly stays 2.6.0. No SMAPI rebuild needed if already
+  using 2.6.0. No save or learned-memory changes.
+- See MAINTENANCE_261.txt for coverage and limitations.
+
+STARDEW LOCAL AGENT — V2.6.0 BETA | PROGRESS DECISION & RECOVERY
+2026-12-30
+
+- Replace blanket movement/objective limits with scoped progress and route-loop
+  observation. Genuine moving NPC and multi-waypoint progress stays eligible.
+- Bounded idle escalation (3/5/10/15/30 seconds when ready and energy permits),
+  live fallback exploration, no blind inputs or bypass of prerequisite gates.
+- HTN-style crop/storage/seed dependencies and resumable objective ledger.
+  Wednesday shop closure is valid; plan next open window instead.
+- Native guarded toolbar selection with exact item/slot/count acknowledgement.
+- Single-flight sleep response, bounded delay before a verified retry,
+  preserve pending save through reconnect; do not renew from stale state.
+- Keep daily save verification, level-up and shipping UI guards, F9 and local
+  foreground-only control. Day report includes wait and productive effect counts.
+- Actual V2.5 day-03: 20 embedded replay states and 17 decision records used for
+  offline regression. No claim of successful live gameplay or compiled bridge.
+- Git fast-forward baseline V2.5.0-beta. Rebuild Mod required.
+- Read MAINTENANCE_26.txt for test scope and limitations.
+
+STARDEW LOCAL AGENT — V2.5.0 BETA | NATIVE REFLEX & DECISION INTEGRITY
+2026-12-29
+
+- Bridge 2.5.0 required: rebuild while the game is closed.
+- Native tick fishing and ordinary-mine combat, shared F9/lease/focus gate.
+- Installed catalog expanded to fish, spawns, shops/stock, gift tastes, standard
+  and active bundles. Missing fields/errors remain visible, never invented.
+- Conservative Community Center item reserve, quality-aware stored quantities,
+  no automated selling/eating/gifting/trash of missing bundle stock.
+- Single task-director authority, separate selection/revalidation, farm and
+  extended options, shop and letter logic; ModEntry split into partials.
+- Six new actual historical user-log replay cases with local geometry, plus
+  bounded simulated complete local route and replanning tests.
+- One daily TXT, verified save-triggered DAY_REPORT, prior-writer comparison.
+- Git bundle now includes HEAD and main; locator and model settings preserved.
+- No live Windows/SMAPI gameplay test performed here; see MAINTENANCE_25.txt.
+
+STARDEW LOCAL AGENT — V2.4.0 BETA | STRUCTURED DATA & REPLAY
+2026-12-29
+
+Maintenance release: see MAINTENANCE_24.txt for data, regression tests, coverage, Git and limitations.
+
+STARDEW LOCAL AGENT — V2.3.0 BETA | NEURAL COORDINATION & RELIABILITY
+2026-12-29
+
+หลักการ: รับรู้เร็วจาก SMAPI, หนึ่งตัวที่มีสิทธิ์สั่งเกม, หลายสมองช่วยวางแผน
+เกมจริงเป็นแหล่งข้อเท็จจริงเสมอ; ไม่สร้างไอเทม ไม่เติมเงิน ไม่วาร์ปหลบข้อจำกัด
+และ LLM ไม่สามารถแก้โค้ดตัวเองหรือเพิ่มสิทธิ์รันคำสั่งได้โดยพลการ
+
+สถาปัตยกรรม
+  SMAPI game thread / sensors / native A* walker / menu validators
+       | immutable latest state (current-user Named Pipe)
+       | rolling checksum files (bootstrap + fallback)
+       v
+  Python StateBus / one foreground input owner / session + run lease
+       |
+       +-- Reflex (F9, combat, events, safe interruption)
+       +-- Task Director (active mission, paused blocks, verified effects)
+       +-- Navigation / inventory / farming / quests / crafting / sleep
+       +-- Error Memory (per save, diagnostic evidence only)
+       +-- Predictive Schedule (background LLM, revalidation)
+       +-- Central Knowledge / learning / game catalog (advisory)
+       |
+       v
+  Guarded existing command channels -> SMAPI validates -> game action
+       |
+       +-- Event journal: one per game day, versioned, actual result
+
+เปลี่ยนแปลงจาก 2.2.0
+- เพิ่ม StatePipe/StateBus แบบอ่านสถานะล่าสุดเท่านั้น, frame length + revision
+  + session identity; ตัด backlog, หากหลุดหรือเก่าเกิน 200ms กลับไปอ่านไฟล์
+  rolling checksum ตามเดิม. คำสั่งใช้ช่องทางเดิมที่มี permission guards.
+  ไม่ใช่ IPC แบบสองทางทั้งหมด; ไม่มีการสั่งเกมจาก background worker.
+- แก้ NativeWalker ปฏิเสธหลังใช้เครื่องมือ: เอา farmBusyUntil ออกจาก
+  เงื่อนไขอนุญาตเดิน อ้างอิง IsPlayerFree/UsingTool, menu, lease, focus, F9
+  และรอ settle 100ms หลังรับเครื่องมือ; เก็บ grace timer สำหรับ observation.
+  ตอบสถานะแยกตาม action_busy, context, expiry, identity, start_changed ฯลฯ.
+  Python รอความพร้อมแบบจำกัดเวลา, ไม่ blacklist ทางเมื่อคำสั่งยังไม่ถูกยอมรับ,
+  และไม่สั่งจัดกึ่งกลางซ้ำถ้าอยู่กลางช่องแล้ว.
+- คืนความสำคัญของงานต่อเนื่อง: Director เดินตาม admitted candidates,
+  รักษางานที่ถูกพัก, คำนวณ progress จากผลจริง; การเคลื่อนที่สำเร็จไม่ใช่ no-effect.
+  ถ้างานไม่คืบ 6 phases (เดิม 14) ให้ defer เมื่อไม่มี mission ที่ต้องรักษา.
+  มี bounded motion-only reattempt หลัง cooldown 40 game minutes เมื่อเข้าเงื่อนไข;
+  ไม่คืนจำนวนการใช้เครื่องมือหรือธุรกรรมที่ผลยังไม่ยืนยัน.
+- Dynamic work: หลังรอซ้ำ เลือกงานจริงใกล้ตัวที่ผ่านข้อจำกัดจากข้อมูลปัจจุบัน
+  รวมปลูก/เก็บของ/ขาย/ทำงานพัฒนาตามสิ่งที่ทำได้ ไม่สร้างงานสมมติขึ้นเอง.
+  ถ้าไม่มีสิ่งที่ทำได้จริง จะพักแทนการสั่งงานมั่ว.
+- Predictive planner: เตรียมงานใกล้จบหรือมีคิวเหลือน้อย และ idle recovery;
+  เก็บแผนเดิมที่ยังถูกต้องเมื่อผลใหม่ว่าง/ใช้ไม่ได้, ไม่ต่ออายุงานเก่าโดยพลการ,
+  ให้ LLM เห็น dependency chain และข้อผิดพลาดที่พบจริง.
+- ปรับการจัดซื้อสำหรับแปลงที่วางแผนแล้ว: ซื้อเติมเมล็ดเมื่อเหลือน้อย
+  ไม่จำเป็นต้องรอหมด; ยังตรวจฤดูกาล, เงินสำรอง, ขนาดกระเป๋า, จำนวนแปลง,
+  เวลาเปิดร้านและงบเที่ยวซื้อ. ไม่ปิดกั้นกิจกรรมอื่นเพราะร้านเปิด
+  หากเที่ยวซื้อไม่พร้อมหรือใช้สิทธิ์เที่ยวซื้อหมดแล้ว.
+- Bed entry: ใช้ footprint ที่ตรวจจากเกม, ให้ความสำคัญกับคู่ตำแหน่งที่เคย
+  เปิด sleep prompt สำเร็จ, พักเมื่อคู่หมด ไม่วน 99 ครั้ง. จำกัด 3 attempts/window,
+  3 windows + final window ตั้งแต่ 24:00, retry เมื่อเวลาผ่านและสถานะใหม่.
+  ยังต้องเดินเข้าเตียงจริง กด Yes จริง และตรวจ save event/วันใหม่จริง.
+- LevelUp: ตรวจ readiness/geometry ของ OK, สลับวิธีกดแบบ bounded และ
+  ไม่สรุปว่าผ่านหน้า LevelUp จากการเปลี่ยนตำแหน่งปุ่มอย่างเดียว.
+  รักษาการตัดสินใจ profession และ native menu validators เดิม.
+- Error Memory สะสมเหตุผล/เป้าหมาย/location/count/day/time/AI version
+  จำกัด 160 รายการต่อ save; ไม่แปลงข้อมูลเป็นโค้ดและไม่ยกเลิกกติกาเกม.
+- Replay audit เพิ่มสถิติ rejected/blocked/native walk reasons,
+  bed exhausted/hold, menu, prediction proposed/validated.
+  ผู้ใช้เลือกไฟล์ TXT หรือ Enter สำหรับล่าสุดได้.
+- Launcher/menu Knowledge Center: ล้างจอทั้งก่อนเมนูและเมื่อเลือก,
+  รอ Enter หลังผลลัพธ์/ข้อผิดพลาด, 0 Exit ไม่ pause ซ้ำ.
+  คงแยก Game/AI/SMAPI, การยืนยันติดตั้ง dependency, F9 และ reconnect.
+- เก็บ model profile Balanced (Qwen2.5 7B + 3B) หรือ Strong (Qwen3 8B + 3B).
+  Fast ใช้ keep_alive=-1, strategist โหลดเมื่อต้องใช้ และ shared inference lane
+  ยก foreground ขึ้นก่อนงานเรียนรู้หรือเตรียมแผน. VRAM 10GB อาจยังมี model
+  eviction/offload ตามสภาพ Ollama, ไม่รับประกัน latency หรือสองโมเดลอยู่ GPU พร้อมกัน.
+- คงระบบเก่าที่ยังใช้งานจริง: sector plans, NPC commitment, route memory,
+  unlock prerequisites, inventory, crafting, mail, quest, mine/combat, farming,
+  project/festival metadata, research/knowledge imports, HUD, auto reconnect.
+  เก็บ source และ tests ที่เรียกใช้; ตัดคู่มือเวอร์ชันเก่าที่ซ้ำ, รายงาน Log เก่า,
+  test outputs เก่า, pycache; ไม่มี raw research logs/เกม/เซฟในแพ็กเกจ.
+
+ข้อสังเกตจาก Log V2.2 ล่าสุด (สามวันเต็ม Spring 28 - Summer 2)
+- native walk 785 requests: 499 arrived, 276 rejected, 10 blocked.
+  rejected ทั้งหมดอยู่ Farm. ข้อความ Native walk permission mismatch, steps=0.
+  ตัวอย่าง Spring 28 #59; Summer 1 #2414; Summer 2 #5515.
+  เงื่อนไข farmBusyUntil ของโค้ดเก่าทำให้เกิด mismatch ได้แม้พร้อมใช้งาน;
+  เป็นเหตุผลที่แก้ก่อน แต่ต้องวัดบนเกมจริงเพื่อยืนยัน.
+- Sleep Summer 2 #8789 และซ้ำรวม 99 ครั้ง: No untried live bed entry pair.
+  แก้การ retry ซ้ำและ bounded recovery ไม่ใช่การข้ามกลไกเตียง.
+- 159 phase wait, predictive proposed 37, validated 15.
+  จัดการ queue เดิมและ idle fallback; validation เป็นสิ่งจำเป็น ไม่ใช่ความล้มเหลวทุกครั้ง.
+- 14 + 2 tests ใหม่ สำหรับ typed rejection, readiness, centered walk,
+  recovery window, stream validation, bounded plan merge, low-stock, menu.
+  รวม offline tests 577; ยังไม่ได้ compile SMAPI mod กับเกมจริง.
+- ไม่มีการ replicate เกมหรือรวม assets/binaries ของเกมและ mod อื่น.
+
+สิ่งที่ยังต้องทดสอบ / ข้อจำกัดที่เปิดเผย
+- Windows Named Pipe กับ SMAPI, C# compilation, movement, bed prompt และ
+  LevelUp ของเซฟจริงยังไม่ผ่าน live verification ในสภาพแวดล้อมนี้.
+- ไม่รับประกันว่าจะไม่มีการชนหรือค้างอีก; retry มีขอบเขต, ไม่ใช้ cheat หรือ
+  force menu close, ถ้าภาพ/สถานะไม่พออาจต้องหยุดรอเพื่อป้องกันความเสียหาย.
+- Native walker ควบคุมการเดินภายในพื้นที่; ผ่านประตู, sleep และธุรกรรมบางส่วน
+  ยังใช้กลไกเดิมที่มี guards; ยังไม่ได้ย้ายทุกกิจกรรมเป็น C# state machine.
+- Full scripted festival interaction, building/tool upgrade quote transactions,
+  advanced fishing/animals/combat/decoration across all cases ยังไม่ครบ;
+  ปรับปรุงจากระบบเดิมไม่ใช่การเพิ่มความสามารถอันที่เกมยังไม่ยืนยัน.
+- LLM ใช้ความรู้และ diagnostic evidence ช่วยตัดสินใจ; ไม่ fine-tune น้ำหนัก
+  โมเดล และไม่แก้ source code เองระหว่างเล่น. งานเรียนรู้เว็บที่ HTTP 403
+  จะข้ามตามกฎเดิม; import คลังความรู้ที่มีอยู่ได้.
+- ทดสอบสั้น: 9 tests, 1 build, 2 game, 3 AI; รัน 2-3 วันในเกม
+  (รวมกลางคืนและ LevelUp ถ้าเกิด) แล้วเปรียบเทียบ rejected/wait/verified save
+  กับสถิติด้านบน; ส่ง daily TXT และ build error ถ้ามี.
+
+﻿STARDEW LOCAL AGENT — V2.2.0 BETA | HYBRID NATIVE INTELLIGENCE
+2026-12-29
+
+- Native C# game-tick local walker with bounded A*, normal simulated movement,
+  road preference, live collision checks and reroute from actual position.
+- Exact run/session/date envelopes, verified arrival, cancellation handshake,
+  F9/focus/lease interruption. No position edits or new warp mechanics.
+- Predictive local model planning before work blocks finish; rank only live
+  admitted objectives, revalidate in the foreground, discard stale results.
+- Preserve interrupted work blocks and V2.1.1 NPC commitment.
+- Learn verified bed-entry pairs by save/location/geometry; distinguish
+  pending nightly save from actual saved event.
+- Bounded ordinary LevelUp OK methods with live button verification; no
+  profession bypass. Add game-tick native mouse submission when available.
+- Single daily research file with explicit AI_VERSION=2.2.0-beta.
+- Full package retains V2.1.1 skills, local knowledge, launcher and F9.
+- 561 offline tests passed; C# build/live Windows gameplay not verified.
+  Not all domain actions migrated to C#; additional menu/event coverage remains
+  subject to actual game testing. See V220_GUIDE_TH.txt.
+
+STARDEW LOCAL AGENT — V2.1.1 BETA | NPC COMMITMENT HOTFIX
+2026-12-29
+
+- Fix premature social mission cancellation when one snapshot lacks a viable
+  same-NPC continuation. Commit NPC identity from initial travel or local approach.
+- Preserve mission across temporary missing choices, fresh-phase invalidations
+  and reconnects; use fresh NPC coordinates and stable approach identity.
+- Missing continuation grace: at least 3 spaced fresh observations and either
+  25 real seconds or 40 game minutes. Debounce map changes; retarget same identity.
+- Bounded pursuit (180 game minutes or 24 movement phases) and 45-game-minute
+  retry cooldown; no forced farm return just because a social mission is deferred.
+- Require actual observed conversation/action outcome; movement alone not completion.
+  Existing emergency, menu, bedtime and native action guards retained.
+- Record NPC lock lifecycle in the existing single daily log with
+  AI_VERSION=2.1.1-beta. Bridge remains 2.1.0; no C# changes.
+- 537 offline tests passing (523 existing + 14 regression tests).
+  Actual Windows/SMAPI gameplay not verified. Defaults need live feedback.
+
+STARDEW LOCAL AGENT — V2.1.0 BETA | DYNAMIC TASK INTELLIGENCE
+2026-12-29
+
+- Replaced V2 high-level strategic arbitration with bounded task director for
+  live V2.1 bridges; short structured priorities, bounded reviews and CPU fallback.
+  Farm-first, crop care, capacity, emergency, mine and bedtime guards retained.
+- Rank feasible alternatives after work blocks; continuation, route loop
+  cooldown, actual effects and per-family work ledger; no automatic home shuttle
+  for completed/deferred social, quest or fishing objectives.
+- Public NPC destination preference; private doors require live open evidence;
+  nearby live NPC tracking, verified route-frontier continuation and speaker
+  evidence for native conversations (not asserted friendship gain).
+- Craft five useful learned recipes with exact live costs and quest reserves;
+  separately verify safe owned-farm placement and inventory/map deltas.
+  Native machine input for eligible crop processing and furnace preserved.
+  Sprinkler coverage, full construction and unsupported recipes remain limited.
+- Festival metadata and planning from installed game data, route closure scope
+  and bounded temporary-scene handling. No automatic festival entry/minigames
+  promised: native scripted scene input/exit remains unsupported.
+- Red HUD adds destination and current action. Launcher requires taskV21Version
+  and manifest 2.1.0; old bridge rejected; F9 unchanged.
+- All V2.1 research gameplay records append to a single per-save per-game-day TXT
+  in ResearchLogs/<save>/Daily. Event lines include actual AI release, run,
+  connection, game/wall clock. No auxiliary daily files even with structured
+  logs enabled; checkpoint summaries are explicitly run-scoped.
+  Original logs preserved; learning and replay read old and new formats.
+- Added offline tests; baseline 512, V2.1 total 523 passing. Live C# build
+  and Windows gameplay not verified.
+
+STARDEW LOCAL AGENT — V2.0.0 BETA | INTEGRATED MISSION INTELLIGENCE
+2026-12-29
+
+- Complete source distribution based on v1.9.0 plus both log-learning and
+  Windows offline-isolation hotfixes. No game binaries or external mod binaries.
+- Persist dynamic per-save mission/letter ledgers instead of silently dropping
+  unrecognized but valid JSON fields. Reset stale active ledgers on save rollback.
+- V2 CPU director: approved-option arbitration, continued objectives, productive
+  alternatives to waiting, clearing-batch diversification, outcome ledger,
+  failure/reverse-edge cooldown, wake condition and watchdog escalation.
+- Live capability/dependency graph and typed read-only catalog queries in
+  strategic model context. No new arbitrary command or engine mutation.
+- Native owned machine observer and limited guarded production skill: collect
+  ready furnace/keg/jar, load common ore + coal into empty furnace, verify exact
+  inventory deltas and machine state. No blanket machine automation or construction.
+- Catalog export adds best-effort installed-game mechanic tables. Missing fields
+  are not assumed. Level-up readiness tolerates an unavailable active flag while
+  preserving exact menu, visible button and profession gates.
+- Bundle 16 new V2 reference notes (46 files total), source index, design and
+  mod evidence. Existing Knowledge Center imports additively once and retains
+  learned material. Offline/idle learners retain bounded policy/schema.
+- Bridge API compatibility version remains 10; V2 feature gate and monotonic
+  snapshot revision. Launcher requires V2 bridge to control game. F9 unchanged.
+- Inspect memory includes V2 ledger; existing separate AI and SMAPI windows,
+  fast/strategist Ollama scheduler and Windows Documents research logs retained.
+- 512 Python offline tests passed (500 baseline + 12 new); test runner uses
+  disposable profile and disables network. Version-dependent launcher tests
+  updated for 2.0; no safety assertions removed.
+- Windows C# build/live Stardew/Ollama not tested in this environment. New native
+  machine interactions, catalog reflection and level-up behavior need live proof.
+  Building construction, full tool upgrade, animal purchase, full bundles,
+  all machine recipes and late-game paths are not complete native executors.
+  See V200_GUIDE_TH.txt for install and acceptance tests.
+
+Historical notes below (older notes are not current feature/test claims).
+
+STARDEW LOCAL AGENT — V1.8.0 BETA | PROJECT INTELLIGENCE
+2026-12-29
+
+- Fix stale Farm observation after LLM review by capturing dependencies before
+  the request and reobserving date, location, inventory and gold before commit.
+- Persistent project and unlock status, supported-action checks, future quest
+  queue from observed quests and recognized catalog conditions; no assumed
+  unlock from a quest title or static building catalog. Building construction
+  and new tool upgrades still require a native executor before execution.
+- Small physical farm development: learned path recipe crafting and exact
+  native path placement in persistent bed aisles. Verify cost and new terrain.
+- Keep local interaction target across movement slices; bound repeated failures.
+- Menu progress checks for Level Up and Shipping, two methods maximum;
+  never count authorization alone as actual menu progress or saved day.
+- Blueprint previews no longer emit new persistent plans; timeline detail
+  is copied at event time. Added project status to Inspect AI memory.
+- Existing local model configuration, saved games, Knowledge Center, logs,
+  emergency F9 and split launcher/SMAPI/AI consoles remain unchanged.
+- 477 Python offline tests passed (464 existing + 13 new).
+  Actual Spring 20 state replay confirms known path recipes and locked/
+  resource-blocked building states. No Windows C# compilation or live game
+  test was possible here; rebuild the bridge and use a backup test save.
+
+Historical notes below.
+
+STARDEW LOCAL AGENT — V1.7.0 BETA | COGNITIVE EXECUTIVE
+2026-12-29
+
+- LLM strategist now controls discretionary work phase priorities, clearing
+  batch size (6–24 verified work actions), seed/planting target (4–12), and
+  next-day goal. Bounded review on morning, verified results, phase boundaries
+  and repeated failures (at most 8 attempts/day; minimum 30 game minutes,
+  longer backoff on failures). Persist valid plan after reconnect.
+- Fast LLM chooses among live eligible actions within optional work phases
+  (at most 10 consultations/day, 30 game-minute gap); one serial inference
+  lane; actual profitable seed offers only for shop decisions (cached choice,
+  up to two consultations/mission). Model failures use a bounded CPU fallback;
+  error type, model, plan source and latency in cognitive_review logs.
+- Crop care/season-safe planting, capacity, committed missions, health and
+  normal game save remain CPU-guarded. Planting has priority when useful
+  stock is actually available; full-bag seed metadata added to bridge.
+- Before seed purchase trip, verify actual free bag capacity; prefer two
+  empty slots, require at least one. Route to previously observed storage
+  from current position using only a verified local corridor. Destination
+  inventory action always checks live chest, actual slots and item identities.
+- A full bag that interrupts a seed mission triggers storage-preparation
+  recovery, limited to one retry after at least two slots restored and time
+  remains. Shop close records cause rather than declaring a purchase.
+- Bedtime goal committed before return; persisted across valid reconnect.
+  At home before sleep time wait; never offer another daytime outing.
+  Verify date advancement AND native save notification.
+- Watchdog reports repeated objective failures, back-and-forth travel,
+  repeated waypoint and two idle clock advances; schedules model review
+  and bounded alternatives without bypassing native safety checks.
+- Research Logs remain in Windows Documents, separate from knowledge;
+  new cognitive_review, cognitive_tactical_choice, cognitive_block_start/end,
+  cognitive_shop_choice, watchdog_issue, precondition_failed/recovered,
+  night_lock and night_complete events. Inspect memory shows plan/review stats.
+- 464 offline tests passing (445 existing + 19 new). Four captured states
+  from spring day 19 replayed as passive inputs; not live gameplay.
+- C# change: advertised cognitiveVersion capability and full-bag SeedInfo.
+  Windows .NET/SMAPI build and real in-game inference/bed/menu execution
+  have NOT been tested in the development environment. Rebuild mod locally.
+
+Historical updates:
+
+STARDEW LOCAL AGENT — V1.6.0 BETA | STRATEGIC DIRECTOR
+2026-12-29
+
+- Persistent mission record, resumes after NPC/event/menu/reflex interruption
+  or a valid reconnect; route arrival is not commerce/quest completion.
+- Confirm seed purchase from live bag counts, protect budget and season,
+  return to the farm once shopping is resolved, and resume interrupted sector.
+- 8x8 farm work sectors based on observed live debris and true survey bounds;
+  prioritize near the house and reserved beds/aisles. Retain active sector,
+  verify removal, only mark surveyed after full same-day coverage. Defer
+  unavailable tool tiers or repeated route failures instead of looping.
+- Strategic CPU dependency chain and once-per-day local strategist review:
+  crop care -> clearing -> bed preparation -> seed -> harvest -> shipping ->
+  overnight revenue -> tool savings/materials. Large-tool upgrade requirements
+  derive from live debris. Tool-upgrade transaction itself is planning only.
+- Same-session passive late-arrival reconciliation; do not blindly send
+  another portal input. Preserve emergency stop and native menu guards.
+- New mission/sector/upgrade events in day TXT. Timeline refreshed about
+  every 30 seconds on new events; prior full per-event logs retained.
+- Knowledge menu inspect shows active mission, sector and upgrade goal.
+- Existing mine foundation gates, combat safety, learning, model profiles,
+  save files, research logs and F9 behavior retained.
+
+Verification: 445 offline Python tests including 20 new strategic regression
+tests. Mocked states only; Windows C# build and real-game test still required.
+See V160_GUIDE_TH.txt and LOG_ANALYSIS_1.6.0.txt.
+
+--- Previous release ---
+STARDEW LOCAL AGENT — V1.5.1 BETA | FARM FIRST & MINE SAFETY
+2026-12-29
+
+- Includes both previous C# compilation fixes (named tuple and local HP variable).
+- Enforced farm-first foundation gate: 24 planned bed tiles, 8 observed crop
+  tiles and 20 verified removals; no early-game Mine/floor choices.
+- Local actionable farm work before optional outings, with additional bounded
+  farm sector surveys when no crop or clearing work is visible.
+- Once foundation is met, permit a healthy, supplied entrance visit for
+  the starter weapon; never enter a hostile floor without actual weapon.
+- One mine expedition per day; health, stamina, number of enemies, observed
+  damage failures, time and work budget control irreversible retreat.
+- Live mine monster IDs, pixel positions, health and entrance ladder from
+  the current native map. Short verified paths, no return-home reset,
+  native swing and normal key fallback, actual HP/result verification.
+- If no exit route exists, only break verified rocks that open a path toward
+  an exit, when safe. Do not mine for extra income while retreating.
+- Native mine exit dialogue, additional bounded LevelUp/QuestLog/GameMenu
+  handling, and diagnostics when a popup is not recognized.
+- No changes to saves, existing knowledge, model settings or Daily TXT logs.
+- Existing F9 emergency stop and separate AI / SMAPI consoles retained.
+
+Verification: 425 Python offline tests passed; earlier Day 18 snapshot replay
+enforced zero mining options. C# requires a real-game Windows build and test.
+Read V151_GUIDE_TH.txt and LOG_ANALYSIS_1.5.1.txt.
+
+--- Previous release ---
+STARDEW LOCAL AGENT — V1.5.0 BETA | GOAL-DRIVEN INTELLIGENCE
+2026-12-29
+
+New:
+- Strategic early/mid/late priorities based on observed farm development,
+  cleared objects, planted beds, money, tools, mine depth, animals and house.
+  LLM may rank within priority bands; CPU owns ordinary work scheduling.
+- Quota spillover: if scheduled blocks are complete, continue with eligible
+  real work instead of always waiting. Preserve failure cooldowns and F9.
+- At 75% bag occupancy prioritize verified storage/consolidation, allow routine
+  storage up to 21:40. Valuable crop/quest/tool protection remains in place.
+- Ordinary Mines 1–120, dynamically detected down ladder, verified up/exit and
+  unlocked elevator interactions. Combat reflex before additional mining.
+- New regular LevelUpMenu handler using exact button + token validation during
+  sleep or resumed run. Profession selection requires discoverable live choice
+  controls; unknown menus remain unclicked rather than guessing.
+- Farm resource clumps: observed stump/log/boulder, tool tier and real HP checks.
+- Prefer road-weighted local and long-range routes; recalculate from actual
+  tile on movement overshoot. Remove generic return-home-as-navigation-reset.
+- Four original blueprint module families, inspired by experienced players.
+  Persist the pattern; actual crop beds and aisles use live geometry.
+- Local scripted quest catalog metadata from installed game plus reference notes.
+- Research logs include stage transitions and blueprint decisions.
+- Existing knowledge, daily logs, save files, local Ollama dual model policy and
+  separate AI/SMAPI consoles retained. Build Bridge 1.5.0 before use.
+
+Verification: 404 Python unit tests pass in the development environment.
+C# compilation and native UI behavior require a live Windows installation
+with Stardew Valley 1.6.x and SMAPI. No game binaries/assets are included.
+
+1.9.0 BETA — 2026-12-29
+Autonomous Cognitive Architecture
+- Root causes from Spring 21–22: 8 routine reviews exhausted at 11:10; 36 waits;
+  two Wood Path craft/deposit cycles; repeated (38,36)/(46,36) waypoints;
+  shipping toolbar mismatch, multiple local mission deferrals; normal save verified.
+- New conservative mission ledger, concrete model agenda, separate bounded recovery
+  review budget, watchdog incident summaries & actual-effect verification.
+- Existing rules/SMAPI lease still own physical authorization. No new input owner.
+- New resource reservations, observed chest contents, path withdrawal and
+  revalidation, route progress/cycle guard, native-drop walking and young-tree sensing.
+- Mailbox/board map probe, chained shopping/board errands; deduplicated letter notes.
+- Native metadata export from installed game; no game assets or dictionary copied
+  into package; existing Wiki study/import and local routine learning retained.
+- Read-only LOG analyzer (menu 11), selected Spring 21 replay fixture and regression tests.
+- New capability marker missionVersion=1, requires Bridge 1.9.0 rebuild.
+- Limitations: native bridge compilation and live game test pending on Windows.
+  Building construction/tool upgrade full executors, all crop/item Wiki entries,
+  complete decoration placement/animal purchase/new advanced gameplay remain
+  dependent on supported native hooks; do not misreport a planned task as completed.

@@ -1,0 +1,351 @@
+STARDEW LOCAL AGENT — REFERENCE CATALOG 1.3.2
+Prepared 28 December 2026.
+285 proposed reading targets; not all retrieved or verified. The packaged facts are independent concise paraphrases and agent strategies.
+Read only allowed public Wiki sources; if access fails, keep local notes and do not circumvent. Verify actual game data.
+
+Getting started and clocks
+  https://stardewvalleywiki.com/Getting_Started
+  https://stardewvalleywiki.com/Day_Cycle
+  https://stardewvalleywiki.com/Energy
+  https://stardewvalleywiki.com/Health
+  https://stardewvalleywiki.com/Weather
+  https://stardewvalleywiki.com/Luck
+  https://stardewvalleywiki.com/Skills
+  https://stardewvalleywiki.com/Experience
+  https://stardewvalleywiki.com/Professions
+  https://stardewvalleywiki.com/Mastery_Cave
+  https://stardewvalleywiki.com/Mastery
+  https://stardewvalleywiki.com/Books
+  https://stardewvalleywiki.com/Bookseller
+  https://stardewvalleywiki.com/Saves
+
+Farm and crops
+  https://stardewvalleywiki.com/The_Farm
+  https://stardewvalleywiki.com/Farm_Maps
+  https://stardewvalleywiki.com/Farming
+  https://stardewvalleywiki.com/Crops
+  https://stardewvalleywiki.com/Spring_Crops
+  https://stardewvalleywiki.com/Summer_Crops
+  https://stardewvalleywiki.com/Fall_Crops
+  https://stardewvalleywiki.com/Winter_Crops
+  https://stardewvalleywiki.com/Seeds
+  https://stardewvalleywiki.com/Fertilizer
+  https://stardewvalleywiki.com/Sprinkler
+  https://stardewvalleywiki.com/Quality_Sprinkler
+  https://stardewvalleywiki.com/Iridium_Sprinkler
+  https://stardewvalleywiki.com/Scarecrow
+  https://stardewvalleywiki.com/Deluxe_Scarecrow
+  https://stardewvalleywiki.com/Greenhouse
+  https://stardewvalleywiki.com/Garden_Pot
+  https://stardewvalleywiki.com/Fruit_Trees
+  https://stardewvalleywiki.com/Trees
+  https://stardewvalleywiki.com/Moss
+  https://stardewvalleywiki.com/Grass
+  https://stardewvalleywiki.com/Hay
+  https://stardewvalleywiki.com/Watering_Can
+  https://stardewvalleywiki.com/Hoe
+  https://stardewvalleywiki.com/Axe
+  https://stardewvalleywiki.com/Pickaxe
+  https://stardewvalleywiki.com/Scythe
+  https://stardewvalleywiki.com/Farm_Pond
+  https://stardewvalleywiki.com/Meadowlands_Farm
+
+Economy and storage
+  https://stardewvalleywiki.com/Shipping
+  https://stardewvalleywiki.com/Inventory
+  https://stardewvalleywiki.com/Chest
+  https://stardewvalleywiki.com/Big_Chest
+  https://stardewvalleywiki.com/Stone_Chest
+  https://stardewvalleywiki.com/Mini-Shipping_Bin
+  https://stardewvalleywiki.com/Trash
+  https://stardewvalleywiki.com/Trash_Cans
+  https://stardewvalleywiki.com/Recycling_Machine
+  https://stardewvalleywiki.com/Backpack
+  https://stardewvalleywiki.com/Shop
+  https://stardewvalleywiki.com/Traveling_Cart
+  https://stardewvalleywiki.com/Pierre%27s_General_Store
+  https://stardewvalleywiki.com/JojaMart
+  https://stardewvalleywiki.com/Blacksmith
+  https://stardewvalleywiki.com/Carpenter%27s_Shop
+  https://stardewvalleywiki.com/Marnie%27s_Ranch
+  https://stardewvalleywiki.com/Fish_Shop
+  https://stardewvalleywiki.com/The_Stardrop_Saloon
+  https://stardewvalleywiki.com/Desert_Trader
+  https://stardewvalleywiki.com/Island_Trader
+
+Crafting and processing
+  https://stardewvalleywiki.com/Crafting
+  https://stardewvalleywiki.com/Resources
+  https://stardewvalleywiki.com/Wood
+  https://stardewvalleywiki.com/Stone
+  https://stardewvalleywiki.com/Hardwood
+  https://stardewvalleywiki.com/Coal
+  https://stardewvalleywiki.com/Fiber
+  https://stardewvalleywiki.com/Copper_Bar
+  https://stardewvalleywiki.com/Iron_Bar
+  https://stardewvalleywiki.com/Gold_Bar
+  https://stardewvalleywiki.com/Iridium_Bar
+  https://stardewvalleywiki.com/Refined_Quartz
+  https://stardewvalleywiki.com/Furnace
+  https://stardewvalleywiki.com/Heavy_Furnace
+  https://stardewvalleywiki.com/Keg
+  https://stardewvalleywiki.com/Preserves_Jar
+  https://stardewvalleywiki.com/Cask
+  https://stardewvalleywiki.com/Dehydrator
+  https://stardewvalleywiki.com/Fish_Smoker
+  https://stardewvalleywiki.com/Mayonnaise_Machine
+  https://stardewvalleywiki.com/Cheese_Press
+  https://stardewvalleywiki.com/Oil_Maker
+  https://stardewvalleywiki.com/Loom
+  https://stardewvalleywiki.com/Seed_Maker
+  https://stardewvalleywiki.com/Tapper
+  https://stardewvalleywiki.com/Mushroom_Log
+  https://stardewvalleywiki.com/Bee_House
+  https://stardewvalleywiki.com/Lightning_Rod
+  https://stardewvalleywiki.com/Battery_Pack
+  https://stardewvalleywiki.com/Crystalarium
+  https://stardewvalleywiki.com/Workbench
+  https://stardewvalleywiki.com/Auto-Grabber
+  https://stardewvalleywiki.com/Auto-Petter
+
+Animals and facilities
+  https://stardewvalleywiki.com/Animals
+  https://stardewvalleywiki.com/Farm_Animals
+  https://stardewvalleywiki.com/Pet
+  https://stardewvalleywiki.com/Horse
+  https://stardewvalleywiki.com/Chicken
+  https://stardewvalleywiki.com/Duck
+  https://stardewvalleywiki.com/Rabbit
+  https://stardewvalleywiki.com/Dinosaur
+  https://stardewvalleywiki.com/Cow
+  https://stardewvalleywiki.com/Goat
+  https://stardewvalleywiki.com/Sheep
+  https://stardewvalleywiki.com/Pig
+  https://stardewvalleywiki.com/Ostrich
+  https://stardewvalleywiki.com/Coop
+  https://stardewvalleywiki.com/Barn
+  https://stardewvalleywiki.com/Silo
+  https://stardewvalleywiki.com/Stable
+  https://stardewvalleywiki.com/Fish_Pond
+  https://stardewvalleywiki.com/Slime_Hutch
+  https://stardewvalleywiki.com/Shed
+  https://stardewvalleywiki.com/Mill
+  https://stardewvalleywiki.com/Well
+  https://stardewvalleywiki.com/Cabin
+  https://stardewvalleywiki.com/Farmhouse
+  https://stardewvalleywiki.com/Furniture
+  https://stardewvalleywiki.com/Flooring
+  https://stardewvalleywiki.com/Wallpaper
+  https://stardewvalleywiki.com/Farm_Cave
+
+Fishing and foraging
+  https://stardewvalleywiki.com/Fishing
+  https://stardewvalleywiki.com/Fish
+  https://stardewvalleywiki.com/Fishing_Strategy
+  https://stardewvalleywiki.com/Fishing_Pole
+  https://stardewvalleywiki.com/Bait
+  https://stardewvalleywiki.com/Tackle
+  https://stardewvalleywiki.com/Crab_Pot
+  https://stardewvalleywiki.com/Training_Rod
+  https://stardewvalleywiki.com/Fiberglass_Rod
+  https://stardewvalleywiki.com/Iridium_Rod
+  https://stardewvalleywiki.com/Advanced_Iridium_Rod
+  https://stardewvalleywiki.com/Foraging
+  https://stardewvalleywiki.com/Spring_Onion
+  https://stardewvalleywiki.com/Salmonberry
+  https://stardewvalleywiki.com/Blackberry
+  https://stardewvalleywiki.com/Artifact_Spot
+  https://stardewvalleywiki.com/Beach
+  https://stardewvalleywiki.com/Tide_Pools
+
+Mines combat and exploration
+  https://stardewvalleywiki.com/Mining
+  https://stardewvalleywiki.com/The_Mines
+  https://stardewvalleywiki.com/Combat
+  https://stardewvalleywiki.com/Monsters
+  https://stardewvalleywiki.com/Weapons
+  https://stardewvalleywiki.com/Rings
+  https://stardewvalleywiki.com/Boots
+  https://stardewvalleywiki.com/Adventurer%27s_Guild
+  https://stardewvalleywiki.com/Skull_Cavern
+  https://stardewvalleywiki.com/The_Desert
+  https://stardewvalleywiki.com/Quarry
+  https://stardewvalleywiki.com/Quarry_Mine
+  https://stardewvalleywiki.com/Volcano_Dungeon
+  https://stardewvalleywiki.com/Ginger_Island
+  https://stardewvalleywiki.com/Golden_Walnut
+  https://stardewvalleywiki.com/Island_Farmhouse
+  https://stardewvalleywiki.com/Island_Field_Office
+  https://stardewvalleywiki.com/Professor_Snail
+  https://stardewvalleywiki.com/Dig_Site
+  https://stardewvalleywiki.com/Qi%27s_Walnut_Room
+  https://stardewvalleywiki.com/Journal_Scraps
+  https://stardewvalleywiki.com/Trinkets
+  https://stardewvalleywiki.com/Dwarvish_Translation_Guide
+
+NPCs and relationships
+  https://stardewvalleywiki.com/Villagers
+  https://stardewvalleywiki.com/Friendship
+  https://stardewvalleywiki.com/Marriage
+  https://stardewvalleywiki.com/Children
+  https://stardewvalleywiki.com/Gifts
+  https://stardewvalleywiki.com/Harvey
+  https://stardewvalleywiki.com/Leah
+  https://stardewvalleywiki.com/Penny
+  https://stardewvalleywiki.com/Abigail
+  https://stardewvalleywiki.com/Alex
+  https://stardewvalleywiki.com/Elliott
+  https://stardewvalleywiki.com/Emily
+  https://stardewvalleywiki.com/Haley
+  https://stardewvalleywiki.com/Maru
+  https://stardewvalleywiki.com/Sam
+  https://stardewvalleywiki.com/Sebastian
+  https://stardewvalleywiki.com/Shane
+  https://stardewvalleywiki.com/Caroline
+  https://stardewvalleywiki.com/Clint
+  https://stardewvalleywiki.com/Demetrius
+  https://stardewvalleywiki.com/Dwarf
+  https://stardewvalleywiki.com/Evelyn
+  https://stardewvalleywiki.com/George
+  https://stardewvalleywiki.com/Gus
+  https://stardewvalleywiki.com/Jas
+  https://stardewvalleywiki.com/Jodi
+  https://stardewvalleywiki.com/Kent
+  https://stardewvalleywiki.com/Krobus
+  https://stardewvalleywiki.com/Leo
+  https://stardewvalleywiki.com/Lewis
+  https://stardewvalleywiki.com/Linus
+  https://stardewvalleywiki.com/Marnie
+  https://stardewvalleywiki.com/Pam
+  https://stardewvalleywiki.com/Pierre
+  https://stardewvalleywiki.com/Robin
+  https://stardewvalleywiki.com/Sandy
+  https://stardewvalleywiki.com/Vincent
+  https://stardewvalleywiki.com/Willy
+  https://stardewvalleywiki.com/Wizard
+
+Quests progression and collections
+  https://stardewvalleywiki.com/Quests
+  https://stardewvalleywiki.com/Bundles
+  https://stardewvalleywiki.com/Community_Center
+  https://stardewvalleywiki.com/Joja_Community_Development_Form
+  https://stardewvalleywiki.com/Special_Orders
+  https://stardewvalleywiki.com/Museum
+  https://stardewvalleywiki.com/Minerals
+  https://stardewvalleywiki.com/Artifacts
+  https://stardewvalleywiki.com/Geode
+  https://stardewvalleywiki.com/Omni_Geode
+  https://stardewvalleywiki.com/Collections
+  https://stardewvalleywiki.com/Achievements
+  https://stardewvalleywiki.com/Perfection
+  https://stardewvalleywiki.com/Secret_Notes
+  https://stardewvalleywiki.com/Lost_Books
+  https://stardewvalleywiki.com/Stardrops
+  https://stardewvalleywiki.com/Railroad
+  https://stardewvalleywiki.com/Sewer
+  https://stardewvalleywiki.com/Witch%27s_Swamp
+  https://stardewvalleywiki.com/Secret_Woods
+
+Cooking and customization
+  https://stardewvalleywiki.com/Cooking
+  https://stardewvalleywiki.com/Recipes
+  https://stardewvalleywiki.com/Buffs
+  https://stardewvalleywiki.com/Queen_of_Sauce
+  https://stardewvalleywiki.com/Saloon
+  https://stardewvalleywiki.com/Kitchen
+  https://stardewvalleywiki.com/Refrigerator
+  https://stardewvalleywiki.com/Tailoring
+  https://stardewvalleywiki.com/Dyeing
+  https://stardewvalleywiki.com/Hats
+  https://stardewvalleywiki.com/Clothing
+  https://stardewvalleywiki.com/Sewing_Machine
+
+Calendar and festivals
+  https://stardewvalleywiki.com/Calendar
+  https://stardewvalleywiki.com/Days_of_the_Week
+  https://stardewvalleywiki.com/Seasons
+  https://stardewvalleywiki.com/Festivals
+  https://stardewvalleywiki.com/Egg_Festival
+  https://stardewvalleywiki.com/Flower_Dance
+  https://stardewvalleywiki.com/Luau
+  https://stardewvalleywiki.com/Dance_of_the_Moonlight_Jellies
+  https://stardewvalleywiki.com/Stardew_Valley_Fair
+  https://stardewvalleywiki.com/Spirit%27s_Eve
+  https://stardewvalleywiki.com/Festival_of_Ice
+  https://stardewvalleywiki.com/Feast_of_the_Winter_Star
+  https://stardewvalleywiki.com/Night_Market
+  https://stardewvalleywiki.com/Desert_Festival
+  https://stardewvalleywiki.com/Trout_Derby
+  https://stardewvalleywiki.com/SquidFest
+  https://stardewvalleywiki.com/Green_Rain
+
+Crop selection and reserves
+  https://stardewvalleywiki.com/Parsnip
+  https://stardewvalleywiki.com/Potato
+  https://stardewvalleywiki.com/Cauliflower
+  https://stardewvalleywiki.com/Strawberry
+  https://stardewvalleywiki.com/Green_Bean
+  https://stardewvalleywiki.com/Kale
+  https://stardewvalleywiki.com/Rhubarb
+  https://stardewvalleywiki.com/Coffee_Bean
+  https://stardewvalleywiki.com/Blueberry
+  https://stardewvalleywiki.com/Melon
+  https://stardewvalleywiki.com/Hot_Pepper
+  https://stardewvalleywiki.com/Tomato
+  https://stardewvalleywiki.com/Corn
+  https://stardewvalleywiki.com/Hops
+  https://stardewvalleywiki.com/Starfruit
+  https://stardewvalleywiki.com/Red_Cabbage
+  https://stardewvalleywiki.com/Wheat
+  https://stardewvalleywiki.com/Cranberries
+  https://stardewvalleywiki.com/Pumpkin
+  https://stardewvalleywiki.com/Yam
+  https://stardewvalleywiki.com/Grape
+  https://stardewvalleywiki.com/Eggplant
+  https://stardewvalleywiki.com/Bok_Choy
+  https://stardewvalleywiki.com/Fairy_Rose
+  https://stardewvalleywiki.com/Ancient_Fruit
+  https://stardewvalleywiki.com/Sweet_Gem_Berry
+  https://stardewvalleywiki.com/Winter_Seeds
+  https://stardewvalleywiki.com/Powdermelon
+  https://stardewvalleywiki.com/Carrot
+  https://stardewvalleywiki.com/Summer_Squash
+  https://stardewvalleywiki.com/Broccoli
+
+Packaged additional fact sources (consulted this turn):
+https://stardewvalleywiki.com/Animals
+https://stardewvalleywiki.com/Artisan_goods
+https://stardewvalleywiki.com/Buffs
+https://stardewvalleywiki.com/Bundles
+https://stardewvalleywiki.com/Cooking
+https://stardewvalleywiki.com/Crab_Pot
+https://stardewvalleywiki.com/Desert
+https://stardewvalleywiki.com/Farm_Pond
+https://stardewvalleywiki.com/Farming
+https://stardewvalleywiki.com/Festivals
+https://stardewvalleywiki.com/Fish
+https://stardewvalleywiki.com/Fish_Shop
+https://stardewvalleywiki.com/Fish_Smoker
+https://stardewvalleywiki.com/Golden_Walnut
+https://stardewvalleywiki.com/Inventory
+https://stardewvalleywiki.com/Island_Farmhouse
+https://stardewvalleywiki.com/Island_Field_Office
+https://stardewvalleywiki.com/Island_Trader
+https://stardewvalleywiki.com/Journal_Scraps
+https://stardewvalleywiki.com/Lost_Books
+https://stardewvalleywiki.com/Mastery_Cave
+https://stardewvalleywiki.com/Night_Market
+https://stardewvalleywiki.com/Qi%27s_Walnut_Room
+https://stardewvalleywiki.com/Quests
+https://stardewvalleywiki.com/Shipping
+https://stardewvalleywiki.com/Skills
+https://stardewvalleywiki.com/Skull_Cavern
+https://stardewvalleywiki.com/Tackle
+https://stardewvalleywiki.com/Tailoring
+https://stardewvalleywiki.com/Trash
+https://stardewvalleywiki.com/Trash_%28item%29
+https://stardewvalleywiki.com/Trash_Cans
+https://stardewvalleywiki.com/Traveling_Cart
+https://stardewvalleywiki.com/Trees
+https://stardewvalleywiki.com/Trout_Derby
+https://stardewvalleywiki.com/Volcano_Dungeon
